@@ -1,0 +1,60 @@
+{
+  "overview": "PROFESSIONAL SUMMARY",
+  "projects": [
+    {
+      "title": "Automated the provisioning of cloud resources, including S3 buckets and IAM roles, using Terraform to ensure infrastructure-as-code best practices for data science projects.",
+      "details": ""
+    },
+    {
+      "title": "Foundation Repair POS System (Present)",
+      "details": "Building an offline-first iPad POS app for technicians with visit workflows, product selection, photo/video capture, and contract PDF generation e-signatures. Developing an admin web portal to manage products, pricing, disclosures, and multi-tenant branding. Integrating with Salesforce CRM for appointments, customers, and contracts; implemented Google Workspace SSO with role-based access. "
+    }
+  ],
+  "skills": [
+    "Highly motivated and results-driven AI/ML Engineer with 3 years of hands-on experience designing",
+    "building",
+    "PySpark",
+    "and deep learning frameworks",
+    "with a core focus on AWS and Snowflake. Skilled in real-time and batch data integration",
+    "advanced transformations",
+    "and implementing robust MLOps architectures. Adept at leveraging tools like Apache Airflow",
+    "Databricks",
+    "and Terraform to operationalize ML frameworks",
+    "optimize cloud costs",
+    "secure AI solutions that meet stringent business requirements",
+    "Cloud Platforms & MLOps: AWS (Kinesis",
+    "S3",
+    "RDS",
+    "SageMaker",
+    "IAM)",
+    "Snowflake",
+    "Azure",
+    "Azure ML Studio",
+    "Languages: Python",
+    "SQL",
+    "Scala",
+    "ML Tools & Frameworks: Scikit-learn",
+    "TensorFlow",
+    "PyTorch",
+    "MLflow",
+    "spaCy",
+    "XGBoost",
+    "Big Data & Streaming: Apache Spark",
+    "Kafka",
+    "AWS Kinesis",
+    "Data Warehousing: Snowflake",
+    "Redshift",
+    "Dimensional Modelling",
+    "Databases: AWS RDS",
+    "PostgreSQL",
+    "MongoDB",
+    "Cosmos DB",
+    "Redis"
+  ],
+  "achievements": [],
+  "contact": {
+    "email": "gsoumya1210@gmail.com",
+    "phone": "+1 9132294771",
+    "linkedin": "https://www.linkedin.com/in/soumya12/"
+  }
+}
