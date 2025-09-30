@@ -1,0 +1,11 @@
+# from repo root
+git fetch origin
+git worktree add /tmp/ghp gh-pages 2>/dev/null || git worktree add -b gh-pages /tmp/ghp
+rm -rf /tmp/ghp/*
+cp -r site/* /tmp/ghp/
+cd /tmp/ghp
+git add --all
+git commit -m "chore: publish site"
+git push origin gh-pages --force
+cd - 
+git worktree remove /tmp/ghp
